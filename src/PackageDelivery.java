@@ -75,6 +75,10 @@ public class PackageDelivery extends TUGAS3.PackageDelivery implements IPackageD
     // Method untuk Menampilkan Info Dasar Paket -
     @Override
     public void displayBasicInfo() {
+        pilihan();
+    }
+
+    private void pilihan() {
         System.out.println("Nama Barang    : " + getItemName());
         System.out.println("Kota Pengirim  : " + getSenderCity());
         System.out.println("Kota Penerima  : " + getReceiverCity());
